@@ -8,6 +8,8 @@ its official source URL and verification date — plus a zero-dependency MCP
 server so Claude Code, Codex, Cursor and other MCP clients can query it
 directly. No signup, no API key.
 
+Listed on the [official MCP Registry](https://registry.modelcontextprotocol.io/v0/servers?search=ai-free-tier-dataset-mcp) as `io.github.j8c2026/ai-free-tier-dataset-mcp`.
+
 Canonical, daily-updated source: **https://blog.8ooc.cn/posts/agent-access/**
 (中文实测站「AI薅羊毛实测」). This repository is the open-source home of the
 dataset snapshot (`pricing.json`) and the MCP server (`dataset_mcp.py`).
