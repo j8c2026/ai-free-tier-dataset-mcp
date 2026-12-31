@@ -1,5 +1,5 @@
 # 用途：PyPI 打包配置（官方 MCP Registry 本地型前置：公开包 + README mcp-name 标记）
-# 输入：dataset_mcp.py 单文件模块；输出：uvx ai-free-tier-dataset-mcp 可运行的包
+# 输入：dataset_mcp.py 单文件模块；输出：本地打包配置（尚未发布 PyPI，2027-01-01 实测 404，README 不宣称 uvx 路径）
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
@@ -7,7 +7,7 @@ build-backend = "hatchling.build"
 [project]
 name = "ai-free-tier-dataset-mcp"
 version = "1.0.0"
-description = "MCP server for a CC BY 4.0 dataset of verified free quotas and limited offers for AI APIs and tools"
+description = "MCP server for a CC BY 4.0 dataset of free quotas and limited offers for AI APIs and tools (192 rows: 156-row main table plus 36 separately listed verified claims)"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"

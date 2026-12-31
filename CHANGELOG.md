@@ -9,9 +9,16 @@ Daily quota changes are logged at https://blog.8ooc.cn/posts/changes/ .
 
 ## Unreleased
 
-- Dataset snapshot sync to 2026-12-31 version: 136 entries
-  (49 long-term free quotas, 64 limited offers, 15 daily check-in,
-  7 daily-reset, 1 expiring notice), up from 123 on 2026-12-29.
+- Dataset snapshot sync to 2027-01-01 version: 192 rows total — main table
+  156 (49 long-term free quotas, 84 limited offers, 1 expiring notice,
+  15 daily check-in, 7 daily-reset; 105 available, 25 pending recheck,
+  26 expired) plus `verified_claims` 36 listed separately (34 available,
+  2 expired). The 192 total is not claimed as all verified. Up from
+  136 on 2026-12-31. Rows whose deadline passed before 2027-01-01 are
+  now marked ended/expired (kept, not deleted).
+- README install path corrected: the package is not on PyPI yet
+  (404 checked 2027-01-01), so the `uvx` instructions were removed;
+  clone + `python3 dataset_mcp.py` is the working path.
 - New fields: `access_tier` / `card_required` (no-card vs card-required
   vs student-verification tiers, added 2026-12-31) and `recheck_by`
   (next verification date per entry).
@@ -19,7 +26,7 @@ Daily quota changes are logged at https://blog.8ooc.cn/posts/changes/ .
 
 ## 1.0.0 — 2026-12-31
 
-- First public release: 123 verified free quotas, limited-time offers,
+- First public release: 123 entries (free quotas, limited-time offers,
   daily check-in and daily-reset credits (snapshot 2026-12-29),
   every row with official source URL and verification date.
 - Zero-dependency single-file MCP server (`dataset_mcp.py`) with
