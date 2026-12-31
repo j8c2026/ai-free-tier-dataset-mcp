@@ -1,5 +1,7 @@
 # AI Free-Tier Dataset & MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-j8c2026-ai-free-tier-dataset-mcp-72ebdacd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-j8c2026-ai-free-tier-dataset-mcp-72ebdacd)
+
 <!-- mcp-name: io.github.j8c2026/ai-free-tier-dataset-mcp -->
 
 [![Blog: AI薅羊毛实测](https://img.shields.io/badge/blog-blog.8ooc.cn-orange)](https://blog.8ooc.cn/)
