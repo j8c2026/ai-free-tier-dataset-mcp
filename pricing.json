@@ -17,14 +17,14 @@
   "license": "CC BY 4.0",
   "license_note": "本数据集以 CC BY 4.0 授权公开：可自由复制、转载、改编与商用，须署名出处「AI薅羊毛实测 blog.8ooc.cn」并注明核对日期；各平台名称与商标归其权利人所有，额度与价格以各平台官方页面现行口径为准。",
   "attribution": "AI薅羊毛实测（blog.8ooc.cn）",
-  "updated_at": "2026-12-29",
-  "version": "2026-12-29",
+  "updated_at": "2026-12-31",
+  "version": "2026-12-31",
   "counts": {
-   "free_quotas": 44,
-   "limited_offers": 56,
-   "expiring_notices": 1,
+   "free_quotas": 49,
+   "limited_offers": 64,
    "daily_checkin": 15,
-   "daily_reset": 7
+   "daily_reset": 7,
+   "expiring_notices": 1
   },
   "fields": {
    "name": "平台或活动名称",
@@ -41,7 +41,10 @@
    "name_url": "表格中名称的链接（站内文章或官方页），无链接则 null",
    "cycle": "领取周期：每天 / 每周 / 每月 / 一次性 / 限时免费 / 长期免费",
    "rmb_estimate": "人民币折算估算（元）：仅面值类（人民币券按面值、美元额度按 1 美元≈6.7 元于 2026-12-24 口径折算）；积分/token 类无官方单价不折算，为 null",
-   "availability": "可用状态（2026-12-29按现有记录标注）：可用 / 已失效（含已结束、已变更无免费层、新注册关闭、截止已过）/ 待复核（金额未列、数字核不到等拿不准）；核实日期见 verified_at"
+   "availability": "可用状态（2026-12-29按现有记录标注）：可用 / 已失效（含已结束、已变更无免费层、新注册关闭、截止已过）/ 待复核（金额未列、数字核不到等拿不准）；核实日期见 verified_at",
+   "access_tier": "领取档位：免绑卡 / 需绑卡 / 学生认证 / 待核实（2026-12-31 新增分档，不与免绑卡混排）",
+   "card_required": "是否需绑付款方式：true 需绑卡（注意超额/到期自动扣费），false 免绑卡，null 官方未核实",
+   "recheck_by": "下次复查日（YYYY-MM-DD，2026-12-31 新增）：到期须回官方页复核数字；null 表示条目已结束/已失效不再复查。规则：长期免费核实后30天、限时/签到/重置14天、即将失效7天，截止日更近则取截止前1天"
   },
   "notes": [
    "免费表收录 33 行（含 3 行已变更标注与 1 行无免费层标注），本数据集按表格逐行收录不删行；X vs Y 对比页与本表同源渲染，不另写数字。",
@@ -68,7 +71,11 @@
    "name_url": "/posts/glm-free-api/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:glm-free-api"
   },
   {
    "name": "DeepSeek API",
@@ -85,7 +92,11 @@
    "name_url": "/posts/deepseek-api-cost-guide/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "free_quotas:deepseek-api-cost-guide"
   },
   {
    "name": "硅基流动",
@@ -102,7 +113,11 @@
    "name_url": "/posts/siliconflow-free-quota/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:siliconflow-free-quota"
   },
   {
    "name": "OpenRouter",
@@ -119,7 +134,11 @@
    "name_url": "/posts/openrouter-free-models/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:openrouter-free-models"
   },
   {
    "name": "Gemini API",
@@ -136,7 +155,11 @@
    "name_url": "/posts/gemini-api-free-quota/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:gemini-api-free-quota"
   },
   {
    "name": "Groq",
@@ -153,7 +176,11 @@
    "name_url": "/posts/groq-free-api/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:groq-free-api"
   },
   {
    "name": "Cloudflare Workers AI",
@@ -170,7 +197,11 @@
    "name_url": "/posts/cloudflare-workers-ai-free/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-22",
+   "fact_id": "free_quotas:cloudflare-workers-ai-free"
   },
   {
    "name": "讯飞星火 API",
@@ -187,7 +218,11 @@
    "name_url": "/posts/xunfei-spark-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:xunfei-spark-free"
   },
   {
    "name": "Keenable 搜索 API",
@@ -204,7 +239,11 @@
    "name_url": "/posts/keenable-search-api-free/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:keenable-search-api-free"
   },
   {
    "name": "MegaSeek",
@@ -221,7 +260,11 @@
    "name_url": "/posts/megaseek-deepseek-free-api/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": null,
+   "fact_id": "free_quotas:megaseek-deepseek-free-api"
   },
   {
    "name": "dl.new",
@@ -238,7 +281,11 @@
    "name_url": "/posts/dl-new-free-10m-tokens-weekly/",
    "cycle": "每周",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-22",
+   "fact_id": "free_quotas:dl-new-free-10m-tokens-weekly"
   },
   {
    "name": "Synap",
@@ -255,7 +302,11 @@
    "name_url": "/posts/synap-free-quota-shrink/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-22",
+   "fact_id": "free_quotas:synap-free-quota-shrink"
   },
   {
    "name": "Gainflow",
@@ -272,7 +323,11 @@
    "name_url": "/posts/gainflow-free-api/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:gainflow-free-api"
   },
   {
    "name": "Voyage AI",
@@ -289,7 +344,11 @@
    "name_url": "/posts/voyage-ai-free-200m-tokens/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:voyage-ai-free-200m-tokens"
   },
   {
    "name": "商汤 SenseNova",
@@ -306,7 +365,11 @@
    "name_url": "/posts/sensenova-decision-free/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:sensenova-decision-free"
   },
   {
    "name": "通义千问/百炼",
@@ -323,7 +386,11 @@
    "name_url": "/posts/tongyi-qianwen-free/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:tongyi-qianwen-free"
   },
   {
    "name": "火山引擎豆包 API",
@@ -340,7 +407,11 @@
    "name_url": "/posts/volcengine-doubao-api/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:volcengine-doubao-api"
   },
   {
    "name": "百度千帆",
@@ -357,7 +428,11 @@
    "name_url": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:17"
   },
   {
    "name": "腾讯 TokenHub",
@@ -374,7 +449,11 @@
    "name_url": "/posts/tencent-tokenhub-free-tokens/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "free_quotas:tencent-tokenhub-free-tokens"
   },
   {
    "name": "Kimi API",
@@ -391,7 +470,11 @@
    "name_url": "/posts/kimi-free-quota/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-21",
+   "fact_id": "free_quotas:kimi-free-quota"
   },
   {
    "name": "Cohere",
@@ -408,7 +491,11 @@
    "name_url": "https://docs.cohere.com/docs/rate-limits",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:20"
   },
   {
    "name": "Fireworks AI",
@@ -425,7 +512,11 @@
    "name_url": "https://docs.fireworks.ai/faq-new/billing-pricing/what-happens-when-i-finish-my-1-dollar-credit",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:21"
   },
   {
    "name": "Nutrient",
@@ -442,7 +533,11 @@
    "name_url": "/posts/nutrient-500-free-api-credits/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "free_quotas:nutrient-500-free-api-credits"
   },
   {
    "name": "Vercel AI Gateway",
@@ -459,7 +554,11 @@
    "name_url": "/posts/vercel-ai-gateway-free-5-credits/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-22",
+   "fact_id": "free_quotas:vercel-ai-gateway-free-5-credits"
   },
   {
    "name": "NVIDIA NIM",
@@ -476,7 +575,11 @@
    "name_url": "/posts/nvidia-nim-free-api/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "待复核"
+   "availability": "待复核",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-22",
+   "fact_id": "free_quotas:nvidia-nim-free-api"
   },
   {
    "name": "七牛 Conatus",
@@ -493,7 +596,11 @@
    "name_url": "/posts/qiniu-conatus-free-100m-tokens/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2026-12-30",
+   "fact_id": "free_quotas:qiniu-conatus-free-100m-tokens"
   },
   {
    "name": "SCNet 国家超算互联网",
@@ -510,7 +617,11 @@
    "name_url": "/posts/scnet-free-10m-tokens/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "free_quotas:scnet-free-10m-tokens"
   },
   {
    "name": "Cerebras",
@@ -527,7 +638,11 @@
    "name_url": "/posts/cerebras-free-api/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-22",
+   "fact_id": "free_quotas:cerebras-free-api"
   },
   {
    "name": "Mistral",
@@ -544,7 +659,11 @@
    "name_url": "https://docs.mistral.ai/admin/billing-usage/usage-limits",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": null,
+   "fact_id": "free_quotas:28"
   },
   {
    "name": "Together AI",
@@ -561,7 +680,11 @@
    "name_url": "https://www.together.ai/pricing",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "待复核"
+   "availability": "待复核",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:29"
   },
   {
    "name": "Hugging Face",
@@ -578,7 +701,11 @@
    "name_url": "https://huggingface.co/docs/inference-providers/en/pricing",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "free_quotas:30"
   },
   {
    "name": "Nebius Token Factory",
@@ -595,7 +722,11 @@
    "name_url": "https://docs.tokenfactory.nebius.com/other-capabilities/billing-new",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "待复核"
+   "availability": "待复核",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:31"
   },
   {
    "name": "阶跃星辰 StepFun",
@@ -612,7 +743,11 @@
    "name_url": "https://platform.stepfun.com/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "free_quotas:32"
   },
   {
    "name": "Inferaft",
@@ -629,7 +764,11 @@
    "name_url": "/posts/inferaft-free-5m-tokens-daily/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "free_quotas:inferaft-free-5m-tokens-daily"
   },
   {
    "name": "Reducto",
@@ -646,7 +785,11 @@
    "name_url": "/posts/reducto-150-free-credits/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:reducto-150-free-credits"
   },
   {
    "name": "Rime",
@@ -663,7 +806,11 @@
    "name_url": "/posts/rime-50-free-voice-api/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:rime-50-free-voice-api"
   },
   {
    "name": "ElevenLabs",
@@ -680,7 +827,11 @@
    "name_url": "/posts/elevenlabs-free-quota/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:elevenlabs-free-quota"
   },
   {
    "name": "Drex",
@@ -697,7 +848,11 @@
    "name_url": null,
    "cycle": "每月",
    "rmb_estimate": 34,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:37"
   },
   {
    "name": "LiveKit Inference",
@@ -714,7 +869,11 @@
    "name_url": null,
    "cycle": "每月",
    "rmb_estimate": 17,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:38"
   },
   {
    "name": "蚂蚁百灵",
@@ -731,7 +890,11 @@
    "name_url": null,
    "cycle": "每月",
    "rmb_estimate": 10,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:39"
   },
   {
    "name": "LandingAI",
@@ -748,7 +911,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": 67,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:40"
   },
   {
    "name": "VLM Run",
@@ -765,7 +932,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": 67,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:41"
   },
   {
    "name": "TRAE 国内版月度积分",
@@ -782,7 +953,11 @@
    "name_url": null,
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-23",
+   "fact_id": "free_quotas:42"
   },
   {
    "name": "HasData 抓取/搜索 API",
@@ -799,7 +974,116 @@
    "name_url": "/posts/cheap-api-price-summary/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-27",
+   "fact_id": "free_quotas:cheap-api-price-summary"
+  },
+  {
+   "name": "Oracle Cloud Free Tier",
+   "category": "长期免费",
+   "quota": "Always Free 常开资源 + 30 天 300 美元试用金",
+   "conditions": "注册需信用卡/类信用卡借记卡验身份（预付/虚拟卡不收）；不升级付费账号不扣费，临时授权预扣 3-5 天释放",
+   "deadline": null,
+   "deadline_note": "Always Free 无期限；300 美元试用金 30 天",
+   "official_url": "https://www.oracle.com/cloud/free/faq/",
+   "official_source_label": "Oracle 官方 FAQ",
+   "verified_at": "2026-12-31",
+   "status": "可用",
+   "site_url": null,
+   "name_url": "/posts/card-required-cloud-free-tier/",
+   "cycle": "长期",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-30",
+   "fact_id": "free_quotas:44"
+  },
+  {
+   "name": "Google Cloud Free Trial",
+   "category": "新用户赠额",
+   "quota": "90 天 300 美元 Welcome credit + Free Tier",
+   "conditions": "注册须绑有效付款方式验身份，0-1 美元临时预授权；试用期不扣费，不手动升级到期自动关账不扣",
+   "deadline": null,
+   "deadline_note": "注册后 90 天",
+   "official_url": "https://cloud.google.com/signup-faqs",
+   "official_source_label": "Google Cloud 官方 FAQ",
+   "verified_at": "2026-12-31",
+   "status": "可用",
+   "site_url": null,
+   "name_url": "/posts/card-required-cloud-free-tier/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-30",
+   "fact_id": "free_quotas:45"
+  },
+  {
+   "name": "Microsoft Azure 免费账户",
+   "category": "新用户赠额",
+   "quota": "30 天 200 美元额度 + 12 个月部分服务免费",
+   "conditions": "须手机号+信用卡/非预付借记卡验身份，约 1 美元临时预授权；不转按量付费不扣费",
+   "deadline": null,
+   "deadline_note": "额度注册后 30 天",
+   "official_url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account-c",
+   "official_source_label": "Microsoft Azure 官方页",
+   "verified_at": "2026-12-31",
+   "status": "可用",
+   "site_url": null,
+   "name_url": "/posts/card-required-cloud-free-tier/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-30",
+   "fact_id": "free_quotas:46"
+  },
+  {
+   "name": "Cloudflare R2 免费档",
+   "category": "长期免费",
+   "quota": "每月 10GB 存储 + 100 万次写 + 1000 万次读，出站流量免费",
+   "conditions": "开通 R2 须先绑付款方式（卡/PayPal 等）；超免费档按量自动扣，存储超额 0.015 美元/GB·月（2027 年新订阅涨至 0.0185）",
+   "deadline": null,
+   "deadline_note": "长期免费档，每月重置",
+   "official_url": "https://developers.cloudflare.com/r2/pricing/",
+   "official_source_label": "Cloudflare 官方定价页",
+   "verified_at": "2026-12-31",
+   "status": "可用",
+   "site_url": null,
+   "name_url": "/posts/card-required-cloud-free-tier/",
+   "cycle": "每月",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-30",
+   "fact_id": "free_quotas:47"
+  },
+  {
+   "name": "AWS Free Tier 新客额度",
+   "category": "新用户赠额",
+   "quota": "注册送 100 美元 + 做任务再送至多 100 美元，Free plan 最长 6 个月",
+   "conditions": "官方称多数新客不用绑卡即可开始；部分账号会被要求付款方式验证（1 美元预扣 3-5 天）；不转 Paid plan 不扣费、到期关账",
+   "deadline": null,
+   "deadline_note": "Free plan 6 个月或额度用完先到为准",
+   "official_url": "https://aws.amazon.com/start-here/?sc_ichannel=ha&sc_icampaign=acq_awsblogsb&sc_icontent=news-resources",
+   "official_source_label": "AWS 官方页",
+   "verified_at": "2026-12-31",
+   "status": "可用",
+   "site_url": null,
+   "name_url": "/posts/aws-vps-ai-free/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-30",
+   "fact_id": "free_quotas:48"
   }
  ],
  "limited_offers": [
@@ -818,7 +1102,11 @@
    "name_url": "/posts/qiniu-conatus-free-100m-tokens/",
    "cycle": "每天",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:qiniu-conatus-free-100m-tokens"
   },
   {
    "name": "SCNet 新客免费 Token",
@@ -835,7 +1123,11 @@
    "name_url": "/posts/scnet-free-10m-tokens/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:scnet-free-10m-tokens"
   },
   {
    "name": "腾讯 TokenHub 新人体验包",
@@ -852,7 +1144,11 @@
    "name_url": "/posts/tencent-tokenhub-free-tokens/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:tencent-tokenhub-free-tokens"
   },
   {
    "name": "微信小程序成长计划二期",
@@ -869,7 +1165,11 @@
    "name_url": "/posts/wechat-miniprogram-1b-free-tokens/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:wechat-miniprogram-1b-free-tokens"
   },
   {
    "name": "MOSS-MOVA-1.1（0积分已结束）",
@@ -886,7 +1186,11 @@
    "name_url": "/posts/moss-mova-11-free-0-credits/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "limited_offers:moss-mova-11-free-0-credits"
   },
   {
    "name": "OpenRouter Inworld 免费模型",
@@ -903,7 +1207,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:5"
   },
   {
    "name": "顺德区算力体验券",
@@ -920,7 +1228,11 @@
    "name_url": "/posts/shunde-compute-voucher-free-tokens/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "待复核"
+   "availability": "待复核",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:shunde-compute-voucher-free-tokens"
   },
   {
    "name": "ADC CapCut AI 类别",
@@ -937,7 +1249,11 @@
    "name_url": "/posts/adc-capcut-30000-credits-free/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:adc-capcut-30000-credits-free"
   },
   {
    "name": "Claude SMB Workshop（Denver 场）",
@@ -954,7 +1270,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:8"
   },
   {
    "name": "商汤小浣熊新用户积分",
@@ -971,7 +1291,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:9"
   },
   {
    "name": "华为云码道新用户积分",
@@ -988,7 +1312,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:10"
   },
   {
    "name": "秒悟 Meoo 新用户积分",
@@ -1005,7 +1333,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:11"
   },
   {
    "name": "PhanthyWork 免费套餐",
@@ -1022,7 +1354,11 @@
    "name_url": null,
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:12"
   },
   {
    "name": "讯飞 AStudio 新用户积分",
@@ -1039,7 +1375,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:13"
   },
   {
    "name": "Agenta 注册积分",
@@ -1056,7 +1396,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:14"
   },
   {
    "name": "优刻得星图新客算力金",
@@ -1073,7 +1417,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": 25,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:15"
   },
   {
    "name": "千问办公桌面端激活",
@@ -1090,7 +1438,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:16"
   },
   {
    "name": "腾讯混元生 3D 新人积分",
@@ -1107,7 +1459,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:17"
   },
   {
    "name": "智谱 GLM Coding Plan 体验卡",
@@ -1124,7 +1480,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:18"
   },
   {
    "name": "Qoder CN 新人试用",
@@ -1141,7 +1501,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:19"
   },
   {
    "name": "ZCode 新用户体验",
@@ -1158,7 +1522,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:20"
   },
   {
    "name": "阿里云学生抵扣金",
@@ -1175,7 +1543,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": 300,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:21"
   },
   {
    "name": "Zed Pro 试用额度",
@@ -1192,7 +1564,11 @@
    "name_url": null,
    "cycle": "一次性",
    "rmb_estimate": 34,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:22"
   },
   {
    "name": "云知声 U2-Decision 限免",
@@ -1209,7 +1585,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:23"
   },
   {
    "name": "面壁 MiniCPM 限免模型",
@@ -1226,7 +1606,11 @@
    "name_url": "/posts/minicpm-free/",
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:minicpm-free"
   },
   {
    "name": "小红书 dots3-note Preview",
@@ -1243,7 +1627,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:25"
   },
   {
    "name": "小米 MiMo V2.5 语音合成限免",
@@ -1260,7 +1648,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:26"
   },
   {
    "name": "Agnes AI 指定模型限免",
@@ -1277,7 +1669,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:27"
   },
   {
    "name": "OpenCode 限时免费模型",
@@ -1294,7 +1690,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:28"
   },
   {
    "name": "ScaleDown 12 月限免",
@@ -1311,7 +1711,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "待复核"
+   "availability": "待复核",
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:29"
   },
   {
    "name": "哔哩哔哩 Index-Translate",
@@ -1328,7 +1732,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:30"
   },
   {
    "name": "SoMark OXR 免费文档解析",
@@ -1345,7 +1753,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:31"
   },
   {
    "name": "七牛 Nemotron 3 Ultra 免费版",
@@ -1362,7 +1774,11 @@
    "name_url": null,
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:32"
   },
   {
    "name": "WorkBuddy 国际版 Kimi K3.2 Flash 限时免费",
@@ -1379,7 +1795,11 @@
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "limited_offers:workbuddy-free-models-intl-vs-cn"
   },
   {
    "name": "WorkBuddy 国际版 DeepSeek V4.1 Flash 限时免费",
@@ -1396,7 +1816,11 @@
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:workbuddy-free-models-intl-vs-cn"
   },
   {
    "name": "WorkBuddy 国内版 Hy4 flash 限时免费",
@@ -1413,7 +1837,11 @@
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:workbuddy-free-models-intl-vs-cn"
   },
   {
    "name": "WorkBuddy 国际版 Hy4 flash 限时免费",
@@ -1430,7 +1858,11 @@
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:workbuddy-free-models-intl-vs-cn"
   },
   {
    "name": "WorkBuddy 国内版 Hy4.1 flash 限时免费",
@@ -1447,7 +1879,11 @@
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:workbuddy-free-models-intl-vs-cn"
   },
   {
    "name": "WorkBuddy 国际版 Hy4.1 Flash 限时免费",
@@ -1464,7 +1900,11 @@
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "限时免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:workbuddy-free-models-intl-vs-cn"
   },
   {
    "name": "GitHub Copilot Student 学生免费",
@@ -1481,7 +1921,11 @@
    "name_url": "/posts/github-copilot-student-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-12",
+   "fact_id": "limited_offers:github-copilot-student-free"
   },
   {
    "name": "Google AI Pro 学生免费 12 个月",
@@ -1498,7 +1942,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "OpenAI Codex 学生 100 美元额度",
@@ -1515,7 +1963,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "一次性",
    "rmb_estimate": 670,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "ChatGPT for Teachers 教师免费",
@@ -1532,7 +1984,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "Claude for Teachers 教师免费",
@@ -1549,7 +2005,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "Claude for Nonprofits 非营利价",
@@ -1566,7 +2026,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "待复核"
+   "availability": "待复核",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "Claude Team 科学家计划",
@@ -1583,7 +2047,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "Perplexity Education Pro 学生/教师价",
@@ -1600,7 +2068,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "Notion Education Plan 学生/教师免费",
@@ -1617,7 +2089,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "JetBrains Student/Teacher Pack",
@@ -1634,7 +2110,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "Zed Student 学生免费 1 年",
@@ -1651,7 +2131,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "每月",
    "rmb_estimate": 67,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "Kiro Students 学生免费 1 年",
@@ -1668,7 +2152,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "每月",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "华为云码道学生认证积分",
@@ -1685,7 +2173,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "学生认证",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "摩尔线程 Coding Plan 免费试用",
@@ -1702,7 +2194,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "天翼云星辰免费 Token",
@@ -1719,7 +2215,11 @@
    "name_url": "/posts/ai-student-teacher-nonprofit-free/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-student-teacher-nonprofit-free"
   },
   {
    "name": "阿里云万镜一刻新人礼包",
@@ -1736,7 +2236,11 @@
    "name_url": "/posts/ai-image-video-free-summary/",
    "cycle": "一次性",
    "rmb_estimate": null,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-image-video-free-summary"
   },
   {
    "name": "OpenHands 申请送 100 美元 credits",
@@ -1753,7 +2257,619 @@
    "name_url": "/posts/openhands-free-100-credits/",
    "cycle": "一次性",
    "rmb_estimate": 670,
-   "availability": "可用"
+   "availability": "可用",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-10",
+   "fact_id": "limited_offers:openhands-free-100-credits"
+  },
+  {
+   "name": "Confluent Cloud",
+   "category": "限时活动",
+   "quota": "新注册 $400 额度，30 天",
+   "conditions": "需绑付款方式，超额自动扣费",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://www.confluent.io/confluent-cloud-faqs/",
+   "official_source_label": "www.confluent.io",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/confluent-cloud-free-400-credits/",
+   "name_url": "/posts/confluent-cloud-free-400-credits/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:confluent-cloud-free-400-credits"
+  },
+  {
+   "name": "Google Cloud Free Trial",
+   "category": "限时活动",
+   "quota": "新用户 $300 额度，90 天",
+   "conditions": "需绑卡验证，不手动升级不扣费",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://cloud.google.com/signup-faqs",
+   "official_source_label": "cloud.google.com",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/google-cloud-free-300-credit/",
+   "name_url": "/posts/google-cloud-free-300-credit/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:google-cloud-free-300-credit"
+  },
+  {
+   "name": "Azure 免费账号",
+   "category": "限时活动",
+   "quota": "新用户 $200 额度，30 天",
+   "conditions": "需信用卡验证，不转按量付费不扣费",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account-c",
+   "official_source_label": "azure.microsoft.com",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/azure-free-200-credit/",
+   "name_url": "/posts/azure-free-200-credit/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:azure-free-200-credit"
+  },
+  {
+   "name": "DigitalOcean",
+   "category": "限时活动",
+   "quota": "直注 $5/90天，推荐链接 $200/60天",
+   "conditions": "需卡或 PayPal，超额自动扣费",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://docs.digitalocean.com/platform/billing/signup-credit/",
+   "official_source_label": "docs.digitalocean.com",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/digitalocean-free-credit-200-or-5/",
+   "name_url": "/posts/digitalocean-free-credit-200-or-5/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:digitalocean-free-credit-200-or-5"
+  },
+  {
+   "name": "Temporal Cloud",
+   "category": "限时活动",
+   "quota": "新账号 $150/90天+每月$5",
+   "conditions": "需绑卡，超额自动扣费",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://temporal.io/pricing",
+   "official_source_label": "temporal.io",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/temporal-cloud-free-150-credits/",
+   "name_url": "/posts/temporal-cloud-free-150-credits/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:temporal-cloud-free-150-credits"
+  },
+  {
+   "name": "Akamai Cloud",
+   "category": "限时活动",
+   "quota": "新客户 $100，60 天，GPU 不抵",
+   "conditions": "需付款方式，超额自动扣费",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://www.akamai.com/lp/free-credit-100-5000",
+   "official_source_label": "www.akamai.com",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/akamai-cloud-free-100-credit/",
+   "name_url": "/posts/akamai-cloud-free-100-credit/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:akamai-cloud-free-100-credit"
+  },
+  {
+   "name": "Brave Search API",
+   "category": "限时活动",
+   "quota": "每计划每月 $5 额度，Search 约1000次",
+   "conditions": "需绑卡激活，预付扣费",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://api-dashboard.search.brave.com/app/plans",
+   "official_source_label": "api-dashboard.search.brave.com",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/brave-search-api-free-5-monthly/",
+   "name_url": "/posts/brave-search-api-free-5-monthly/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:brave-search-api-free-5-monthly"
+  },
+  {
+   "name": "Daytona",
+   "category": "限时活动",
+   "quota": "$200 算力：邮箱$100+绑卡$100，GPU 不抵",
+   "conditions": "一半需绑卡",
+   "deadline": null,
+   "deadline_note": "无固定截止日，以官方现行口径为准",
+   "official_url": "https://www.daytona.io/pricing",
+   "official_source_label": "www.daytona.io",
+   "verified_at": "2026-12-31",
+   "status": "当前有效",
+   "site_url": "/posts/daytona-free-200-compute/",
+   "name_url": "/posts/daytona-free-200-compute/",
+   "cycle": "一次性",
+   "rmb_estimate": null,
+   "availability": "可用",
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-14",
+   "fact_id": "limited_offers:daytona-free-200-compute"
+  },
+  {
+   "name": "腾讯云OpenClaw免费服务器怎么领",
+   "category": "声明抽取待复核",
+   "quota": "> 名称说明：OpenClaw 原名 Clawdbot，2026 年 1 月先后改名 Moltbot、OpenClaw，搜 Clawdbot 找的是同一个项目；结论先行：**今晚（2026 年 12 月 24 日 23:59）截止，还没领的先领再说**",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-31",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/tencent-openclaw-free-server-deadline/",
+   "name_url": "/posts/tencent-openclaw-free-server-deadline/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:tencent-openclaw-free-server-deadline",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "CodeBuddy免费版每月500积分够用吗",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：CodeBuddy 国内个人体验版**免费，每月 500 积分**，代码实时补全 5,000 次/月，轻量写几个小项目够用；天天高强度写代码，建议上标准版——99 元/月，连续包月 70 元/月，每月实得 4,000 积分；本文价格为 2026 年 12 月 21 日核实的官方价目口径，国内版为人民币，国际版为美元，两套别混",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/codebuddy-free-quota/",
+   "name_url": "/posts/codebuddy-free-quota/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:codebuddy-free-quota",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "OpenRouter免费模型怎么领",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：OpenRouter 所有 ID 以 `:free` 结尾的模型都是 0 美元/token，注册创建 API Key 就能用，不需要绑卡；限额按请求次数算：每分钟 20 次；账户累计购买额度不足 10 美元时每天 50 次，累计买满 10 美元后每天涨到 1000 次，且按历史购买总额判定，花掉余额也不会掉回去",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/openrouter-free-credits/",
+   "name_url": "/posts/openrouter-free-credits/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:openrouter-free-credits",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Devin送ChatGPT用户30天Max",
+   "category": "声明抽取待复核",
+   "quota": "> **一句话答案**：有 ChatGPT 账号、且是 Devin 免费版用户或新用户，1 月 3 日前去官方活动页连接账号兑换，可白嫖 30 天、最高 Max 档用量的 Devin，官方补贴 200 美元 credits；代价是模型 token 扣你自己的 ChatGPT 额度；官方补贴 | 200 美元 Devin credits（覆盖模型之外的云端运行等成本） |",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/devin-chatgpt-free-30-days-max/",
+   "name_url": "/posts/devin-chatgpt-free-30-days-max/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:devin-chatgpt-free-30-days-max",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Mureka V9.6",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：Mureka V9.6 现在还用不上——昆仑万维 2026 年 12 月 22 日公布它登顶 Artificial Analysis 人声歌曲榜（Elo 一次涨 67 分、全球第一，器乐榜涨 62 分、全球第二，距榜首 Suno v6 不到 1 分），但国内外版本都还在内测，全量上线时间官方未公布；付费档 Pro 年付 96 美元（每月 5000 Gold、约 500 首，含下载与商用权），Premier 年付标价 288 美元（每月 20000 Gold、约 2000 首）；媒体报道的 199 美元是新用户首周促销价，不是标价，下单前看清结算页",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/mureka-v96-free-quota/",
+   "name_url": "/posts/mureka-v96-free-quota/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:mureka-v96-free-quota",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "ChatGPT Business首月0元",
+   "category": "声明抽取待复核",
+   "quota": "这次的关键数字只有三个：优惠码 WTHH7YCT5WGTRD6H、抵 1 个标准席位 25 美元、首月应付 0 美元；数字于 2026 年 12 月 26 日交叉核实：X 用户 @Jonnyhlkw 12 月 26 日的转述，与 12 月 25 日多家海外优惠站的记录一致（码、25 美元抵扣、1 席、绑卡、次月 25 美元/席）；OpenAI 官方公开页面未列出这个码，截止时间官方未公布，最终以官方结账页显示为准",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "https://chatgpt.com/pricing/offers?promoCode=WTHH7YCT5WGTRD6H",
+   "official_source_label": "chatgpt.com",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/chatgpt-business-first-month-free/",
+   "name_url": "/posts/chatgpt-business-first-month-free/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:chatgpt-business-first-month-free",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "GitHub Codespaces免费额度",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：GitHub Free 个人账号每月自带 **Codespaces 120 核时算力 + 15 GB-month 存储**，不用另外开通付费套餐；120 核时换算成实际开机时长，2 核机约 **60 小时/月**、4 核机约 **30 小时/月**",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "https://docs.github.com/en/get-started/learning-about-github/githubs-plans",
+   "official_source_label": "docs.github.com",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/github-codespaces-free-120-core-hours/",
+   "name_url": "/posts/github-codespaces-free-120-core-hours/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:github-codespaces-free-120-core-hours",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "ChatGPT Pro送API额度吗",
+   "category": "声明抽取待复核",
+   "quota": "ChatGPT Pro 每月送与订阅价等额的 OpenAI API 额度——100 美元档送 100 美元、200 美元档送 200 美元、500 美元档送 500 美元；Business 标准席每席 20 美元、高级席每席 100 美元，整个工作区每月封顶 500 美元；2026 年 12 月 28 日核实 OpenAI 官方开发者文档《API credits for ChatGPT subscribers》",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/chatgpt-pro-api-credits-free/",
+   "name_url": "/posts/chatgpt-pro-api-credits-free/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:chatgpt-pro-api-credits-free",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Liquid AI免费API吗",
+   "category": "声明抽取待复核",
+   "quota": "** Liquid AI 官方计费文档（2026 年 12 月 28 日核实）写明：个人工作区（personal workspace）开通即带 **2 美元试用额度**，有效期 **364 天**，额度没用完之前**不用绑卡**；额度用完或过期后请求会暂停，要加卡或补充额度才能继续；后来新建的其他组织（organization）不再送这 2 美元",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/liquid-ai-free-2-credits-api/",
+   "name_url": "/posts/liquid-ai-free-2-credits-api/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:liquid-ai-free-2-credits-api",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Modal免费额度多少",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：Modal 的 Starter 档月费 **0 美元，每月送 30 美元算力额度**，GPU、CPU、内存都按秒计费，额度每月刷新——这是 Modal 官方页面写明的口径，核实于 2026 年 12 月 28 日；两个容易踩的坑：一是**用 GPU 必须绑有效支付方式**，超额部分自动按量扣费；二是 **Model API 的 token 费用不走这 30 美元**，从第一笔请求就单独计费",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/modal-starter-free-30-credits/",
+   "name_url": "/posts/modal-starter-free-30-credits/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:modal-starter-free-30-credits",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Rabbit R1 AI功能不再免费",
+   "category": "声明抽取待复核",
+   "quota": "这与 2024 年 CES 发布时「买断、无需月度订阅」的宣传不一致；Everyday 档 | 20 美元/月 | 每周 30 分钟电话，额度每周五 12:00 UTC 刷新、不结转 | Rabbit 官方定价页 |",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "https://m.rabbit.tech/support/article/os3-pricing",
+   "official_source_label": "m.rabbit.tech",
+   "verified_at": "2026-12-30",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/rabbit-r1-ai-subscription-20/",
+   "name_url": "/posts/rabbit-r1-ai-subscription-20/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "需绑卡",
+   "card_required": true,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:rabbit-r1-ai-subscription-20",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Gemini CLI免费额度没了",
+   "category": "声明抽取待复核",
+   "quota": "Google 官方 2026 年 5 月 19 日公告：2026 年 6 月 18 日起，Gemini CLI 和 Gemini Code Assist IDE 扩展停止为个人免费用户、Google AI Pro 和 Ultra 用户提供服务，个人用户迁移到 Antigravity CLI（命令 `agy`）；以前搜到的「每天免费 1000 次」是停服前的旧口径，现在用 Google 账号登录 Gemini CLI 已经跑不通",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "https://developers.googleblog.com/search/?author=Dmitry+Lyalin",
+   "official_source_label": "developers.googleblog.com",
+   "verified_at": "2026-12-31",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/gemini-cli-free-quota-migration/",
+   "name_url": "/posts/gemini-cli-free-quota-migration/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:gemini-cli-free-quota-migration",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "GPT-6.3Astra多少钱",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：GPT-6.3 Astra（就是大家说的 6.3a）是 OpenAI 2026 年 12 月 11 日发布的最新旗舰，距上一代 6.2 Astra 只有 24 天；API 标准价输入 8 美元、缓存输入 0.40 美元、输出 40 美元/百万 token，和 6.2 完全同价；ChatGPT 和 Codex 里向 Plus、Pro、Business、Edu、Enterprise 推出，Plus/Pro/Business 用量是 6.2 的 3 倍",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/gpt-63-astra-price/",
+   "name_url": "/posts/gpt-63-astra-price/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:gpt-63-astra-price",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "1000亿Token要花多少钱",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：**1000 亿 Token 用便宜国产 API 约 7.5 万到 13 万元，用海外旗舰最高约 56 万美元，个人用户根本用不完；免费线理论上 0 元，但都有每日限额，烧完 1000 亿要等很多年",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-25",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/100-billion-tokens-cost/",
+   "name_url": "/posts/100-billion-tokens-cost/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:100-billion-tokens-cost",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Acestes Cloud免费试用7天",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：Acestes Cloud Pro 官网定价页写明 **7 天免费试用，试用结束后 20 美元/月、随时可取消**，套餐含每月 50 美元 AI 额度与 2 核 4GB 云电脑（官网口径，核实于 2026-12-30）；同一期素材里的商汤小浣熊免费版每天 300 积分，但积分有效期有两个互相冲突的说法，见下文，不要按 7 天囤积来规划",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "https://tryacestes.com/",
+   "official_source_label": "tryacestes.com",
+   "verified_at": "2026-12-30",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/acestes-cloud-pro-ai-free/",
+   "name_url": "/posts/acestes-cloud-pro-ai-free/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:acestes-cloud-pro-ai-free",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "AI免费额度排行榜2026",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：只看免费版能薅多少，**前三名是腾讯元宝、文心一言（百度文心）、豆包**——三家个人使用 0 元、基础对话不限次、没有必须买的会员墙；紧随其后的是 DeepSeek（0 元无订阅档，但 2026 年 11 月起有每日额度）和 ChatGPT 免费版（文字聊天不限次）；本文全部数字为 2026 年 12 月 21 日核实口径，美元与人民币分开标注，官方未公布的固定次数照实标注，不编造",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/ai-free-quota-ranking/",
+   "name_url": "/posts/ai-free-quota-ranking/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:ai-free-quota-ranking",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Claude API免费额度吗",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：Claude API **没有免费层，也没有新账号免费额度**，最低先充 5 美元才能发第一条请求；按每百万 token 算，Haiku 5.5 输入 0.10 美元 / 输出 0.50 美元，Sonnet 5.5 输入 2 美元 / 输出 10 美元，Opus 5.5 输入 4 美元 / 输出 20 美元，Fable 5.2 输入 8 美元 / 输出 40 美元",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/anthropic-api-pricing/",
+   "name_url": "/posts/anthropic-api-pricing/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:anthropic-api-pricing",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Claude Code多少钱一个月",
+   "category": "声明抽取待复核",
+   "quota": "入门是 Pro 20 美元/月（年付 200 美元、折合 17 美元/月），用量不够再上 Max 100 美元/月（约 5 倍 Pro 用量）或 Ultra 200 美元/月（约 10 倍 Pro 周用量）；本文价格于 2026 年 12 月 21 日核实，美元计价、税前，以官网定价页为准",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/claude-code-cost-guide/",
+   "name_url": "/posts/claude-code-cost-guide/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:claude-code-cost-guide",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "Claude Sonnet5.6免费",
+   "category": "声明抽取待复核",
+   "quota": "Anthropic 于 2026 年 12 月 21 日发布 Claude Opus 5.6 与 Claude Sonnet 5.6，Sonnet 5.6 直接成为 Claude 免费版的默认模型，不用开订阅就能用；Opus 5.6 只在付费档；API 价格与上一代 5.5 完全持平：Opus 5.6 输入 4 美元、输出 20 美元每百万 token，Sonnet 5.6 输入 2 美元、输出 10 美元每百万 token",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/claude-opus-sonnet-56-free/",
+   "name_url": "/posts/claude-opus-sonnet-56-free/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:claude-opus-sonnet-56-free",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
+  },
+  {
+   "name": "豆包专业版 68 元值不值",
+   "category": "声明抽取待复核",
+   "quota": "结论先行：豆包免费版能长期用，基础对话和联网搜索不限次数，0 元；专业版标准套餐连续包月 68 元/月，额度为免费版 5 倍以上；加强 200 元/月、高级 500 元/月",
+   "conditions": "声明抽取回填，未回官方复核；绑卡/付费条件以文章与官方页为准",
+   "deadline": null,
+   "deadline_note": "待复核",
+   "official_url": "",
+   "official_source_label": "待补官方链接",
+   "verified_at": "2026-12-29",
+   "status": "待复核",
+   "availability": "待复核",
+   "site_url": "/posts/doubao-free-guide/",
+   "name_url": "/posts/doubao-free-guide/",
+   "cycle": "待复核",
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "limited_offers:doubao-free-guide",
+   "source": "claim_coverage 声明抽取回填（2026-12-31）"
   }
  ],
  "expiring_notices": [
@@ -1772,7 +2888,11 @@
    "name_url": "/posts/inception-mercury-free-tokens/",
    "cycle": "长期免费",
    "rmb_estimate": null,
-   "availability": "已失效"
+   "availability": "已失效",
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": null,
+   "fact_id": "expiring_notices:inception-mercury-free-tokens"
   }
  ],
  "daily_checkin": [
@@ -1790,7 +2910,11 @@
    "site_url": "/posts/pixai-free-credits/",
    "name_url": "/posts/pixai-free-credits/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:pixai-free-credits"
   },
   {
    "name": "Trae 国内版每日签到",
@@ -1806,7 +2930,11 @@
    "site_url": "/posts/trae-free-quota/",
    "name_url": "/posts/trae-free-quota/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:trae-free-quota"
   },
   {
    "name": "Qoder CN 每日领取",
@@ -1822,7 +2950,11 @@
    "site_url": "/posts/china-ai-coding-tools-free/",
    "name_url": "/posts/china-ai-coding-tools-free/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:china-ai-coding-tools-free"
   },
   {
    "name": "即梦每日登录积分",
@@ -1838,7 +2970,11 @@
    "site_url": "/posts/jimeng-free-quota/",
    "name_url": "/posts/jimeng-free-quota/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-04",
+   "fact_id": "daily_checkin:jimeng-free-quota"
   },
   {
    "name": "Vidu 每日登录积分",
@@ -1854,7 +2990,11 @@
    "site_url": "/posts/vidu-free-quota/",
    "name_url": "/posts/vidu-free-quota/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:vidu-free-quota"
   },
   {
    "name": "商汤小浣熊每日积分",
@@ -1870,7 +3010,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:5"
   },
   {
    "name": "华为云码道每日签到",
@@ -1886,7 +3030,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2026-12-30",
+   "fact_id": "daily_checkin:6"
   },
   {
    "name": "秒悟 Meoo 每日登录",
@@ -1902,7 +3050,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:7"
   },
   {
    "name": "魔搭社区魔粒",
@@ -1918,7 +3070,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:8"
   },
   {
    "name": "ACE Music 每日生成",
@@ -1934,7 +3090,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:9"
   },
   {
    "name": "PhanthyWork 每日签到",
@@ -1950,7 +3110,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:10"
   },
   {
    "name": "讯飞 AStudio 每日登录",
@@ -1966,7 +3130,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:11"
   },
   {
    "name": "Agenta 每日免费积分",
@@ -1982,7 +3150,11 @@
    "site_url": null,
    "name_url": null,
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:12"
   },
   {
    "name": "WorkBuddy 国际版每日签到",
@@ -1998,7 +3170,11 @@
    "site_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:workbuddy-free-models-intl-vs-cn"
   },
   {
    "name": "WorkBuddy 国内版 Buddy 加油站签到",
@@ -2014,7 +3190,11 @@
    "site_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "name_url": "/posts/workbuddy-free-models-intl-vs-cn/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_checkin:workbuddy-free-models-intl-vs-cn"
   }
  ],
  "daily_reset": [
@@ -2032,7 +3212,11 @@
    "site_url": "/posts/megaseek-deepseek-free-api/",
    "name_url": "/posts/megaseek-deepseek-free-api/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": null,
+   "fact_id": "daily_reset:megaseek-deepseek-free-api"
   },
   {
    "name": "七牛 Conatus",
@@ -2048,7 +3232,11 @@
    "site_url": "/posts/qiniu-conatus-free-100m-tokens/",
    "name_url": "/posts/qiniu-conatus-free-100m-tokens/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2026-12-30",
+   "fact_id": "daily_reset:qiniu-conatus-free-100m-tokens"
   },
   {
    "name": "Cloudflare Workers AI",
@@ -2064,7 +3252,11 @@
    "site_url": "/posts/cloudflare-workers-ai-free/",
    "name_url": "/posts/cloudflare-workers-ai-free/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_reset:cloudflare-workers-ai-free"
   },
   {
    "name": "OpenRouter 免费模型",
@@ -2080,7 +3272,11 @@
    "site_url": "/posts/openrouter-free-models/",
    "name_url": "/posts/openrouter-free-models/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-05",
+   "fact_id": "daily_reset:openrouter-free-models"
   },
   {
    "name": "Gemini API 免费层",
@@ -2096,7 +3292,11 @@
    "site_url": "/posts/gemini-api-free-quota/",
    "name_url": "/posts/gemini-api-free-quota/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-05",
+   "fact_id": "daily_reset:gemini-api-free-quota"
   },
   {
    "name": "Suno 免费版",
@@ -2112,7 +3312,11 @@
    "site_url": "/posts/suno-free-quota/",
    "name_url": "/posts/suno-free-quota/",
    "cycle": "每天",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "待核实",
+   "card_required": null,
+   "recheck_by": "2027-01-04",
+   "fact_id": "daily_reset:suno-free-quota"
   },
   {
    "name": "dl.new 免费档",
@@ -2128,7 +3332,11 @@
    "site_url": "/posts/dl-new-free-10m-tokens-weekly/",
    "name_url": "/posts/dl-new-free-10m-tokens-weekly/",
    "cycle": "每周",
-   "rmb_estimate": null
+   "rmb_estimate": null,
+   "access_tier": "免绑卡",
+   "card_required": false,
+   "recheck_by": "2027-01-07",
+   "fact_id": "daily_reset:dl-new-free-10m-tokens-weekly"
   }
  ]
 }
