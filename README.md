@@ -2,7 +2,7 @@
 
 <!-- mcp-name: io.github.j8c2026/ai-free-tier-dataset-mcp -->
 
-A CC BY 4.0 dataset of **123 verified free quotas, limited-time offers, daily
+A CC BY 4.0 dataset of **136 verified free quotas, limited-time offers, daily
 check-in and daily-reset credits** for AI APIs and tools — every row carries
 its official source URL and verification date — plus a zero-dependency MCP
 server so Claude Code, Codex, Cursor and other MCP clients can query it
@@ -118,7 +118,7 @@ https://blog.8ooc.cn/posts/methodology/
 
 ## 中文说明
 
-AI薅羊毛实测（blog.8ooc.cn）维护一份 AI 免费额度数据集：123 条长期免费额度、
+AI薅羊毛实测（blog.8ooc.cn）维护一份 AI 免费额度数据集：136 条长期免费额度、
 限时优惠、每日签到与每日重置积分，逐行标注官方来源链接与核对日期，官方未公布
 的数字明确标注、不编造。数据集以 pricing.json 形式按 CC BY 4.0 开放（署名即可
 商用），并提供零依赖 MCP 服务端，Agent 可直接查询额度与即将到期的活动；另有
