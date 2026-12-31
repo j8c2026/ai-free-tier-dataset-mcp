@@ -1,0 +1,13 @@
+# 用途：数据集引用信息（GitHub Cite this repository）
+cff-version: 1.2.0
+title: "AI Free-Tier Dataset & MCP Server"
+message: "If you use this dataset, please cite it with attribution to blog.8ooc.cn and the verification date."
+type: dataset
+authors:
+  - name: "AI薅羊毛实测"
+    website: "https://blog.8ooc.cn/"
+url: "https://blog.8ooc.cn/posts/agent-access/"
+repository-code: "https://github.com/j8c2026/ai-free-tier-dataset-mcp"
+license: CC-BY-4.0
+version: "2026-12-29"
+date-released: "2026-12-31"

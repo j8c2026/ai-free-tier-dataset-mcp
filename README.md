@@ -1,0 +1,125 @@
+# AI Free-Tier Dataset & MCP Server
+
+<!-- mcp-name: io.github.j8c2026/ai-free-tier-dataset-mcp -->
+
+A CC BY 4.0 dataset of **123 verified free quotas, limited-time offers, daily
+check-in and daily-reset credits** for AI APIs and tools — every row carries
+its official source URL and verification date — plus a zero-dependency MCP
+server so Claude Code, Codex, Cursor and other MCP clients can query it
+directly. No signup, no API key.
+
+Canonical, daily-updated source: **https://blog.8ooc.cn/posts/agent-access/**
+(中文实测站「AI薅羊毛实测」). This repository is the open-source home of the
+dataset snapshot (`pricing.json`) and the MCP server (`dataset_mcp.py`).
+
+## What's in the dataset
+
+Snapshot of 2026-12-29 (`pricing.json`, `meta.counts`):
+
+| Section | Entries | What it covers |
+|---|---:|---|
+| `free_quotas` | 44 | Long-term free tiers of AI APIs/tools |
+| `limited_offers` | 56 | Limited-time offers and trials |
+| `expiring_notices` | 1 | Offers about to expire |
+| `daily_checkin` | 15 | Daily check-in credits (manual claim) |
+| `daily_reset` | 7 | Daily-reset credits (automatic) |
+
+Each row includes: name, category, quota (plain text with amount/count/token
+terms), conditions, deadline, official source URL, verification date
+(`verified_at`), status, cycle (daily/weekly/monthly/one-time/limited), and a
+link to the matching write-up on blog.8ooc.cn. Numbers the provider does not
+publish are explicitly marked as unpublished — never filled in from
+third-party aggregators.
+
+Raw data without the MCP server:
+
+- JSON: https://blog.8ooc.cn/data/pricing.json
+- RSS (full text): https://blog.8ooc.cn/index.xml
+- llms.txt index: https://blog.8ooc.cn/llms.txt
+
+## MCP server
+
+`dataset_mcp.py` is a single-file, zero-dependency Python MCP server
+(stdio, JSON-RPC 2.0). It reads a local `pricing.json` when present and
+otherwise fetches the canonical public copy (10-minute cache), so answers
+stay current even from a stale checkout.
+
+### Tools
+
+| Tool | What it does |
+|---|---|
+| `dataset_meta` | Dataset version, entry counts, license, field definitions |
+| `search_free_quotas` | Search entries by keyword, category, cycle or status |
+| `get_entry` | Fetch one entry in full by name |
+| `list_expiring` | List limited offers expiring within N days |
+
+### Install
+
+With [uv](https://docs.astral.sh/uv/) (recommended):
+
+```json
+{
+  "mcpServers": {
+    "ai-free-tier-dataset": {
+      "command": "uvx",
+      "args": ["ai-free-tier-dataset-mcp"]
+    }
+  }
+}
+```
+
+Or clone and run the single file with any Python 3.10+:
+
+```bash
+git clone https://github.com/j8c2026/ai-free-tier-dataset-mcp
+python3 ai-free-tier-dataset-mcp/dataset_mcp.py --self-test
+```
+
+```json
+{
+  "mcpServers": {
+    "ai-free-tier-dataset": {
+      "command": "python3",
+      "args": ["/path/to/ai-free-tier-dataset-mcp/dataset_mcp.py"]
+    }
+  }
+}
+```
+
+Set `BLOG_PRICING_JSON` to point at a local `pricing.json` if you want to
+pin a snapshot instead of fetching the canonical copy.
+
+### Example queries for your agent
+
+- "Which AI APIs have a permanent free tier with no credit card?"
+- "What free credits reset daily, and how do I claim them?"
+- "Which limited offers expire in the next 7 days?"
+
+## Methodology
+
+Every number is verified against the provider's official pricing or activity
+page and stamped with the verification date; changes (quota cuts, ended
+trials, expired offers) are logged on the
+[changes page](https://blog.8ooc.cn/posts/changes/). Only legitimate free
+tiers and official activities are listed — no paywall bypass, reverse-proxy
+or bulk-registration schemes. Details:
+https://blog.8ooc.cn/posts/methodology/
+
+## License
+
+- Code (`dataset_mcp.py`): MIT, see [LICENSE](LICENSE).
+- Dataset (`pricing.json`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) —
+  free to copy, adapt and use commercially with attribution to
+  「AI薅羊毛实测 blog.8ooc.cn」 and the verification date. Provider names and
+  trademarks belong to their owners; quotas and prices follow each
+  provider's current official pages.
+
+## 中文说明
+
+AI薅羊毛实测（blog.8ooc.cn）维护一份 AI 免费额度数据集：123 条长期免费额度、
+限时优惠、每日签到与每日重置积分，逐行标注官方来源链接与核对日期，官方未公布
+的数字明确标注、不编造。数据集以 pricing.json 形式按 CC BY 4.0 开放（署名即可
+商用），并提供零依赖 MCP 服务端，Agent 可直接查询额度与即将到期的活动；另有
+RSS 全文与 llms.txt 供订阅和机器读取。无需注册、无需 API Key。最新版以
+https://blog.8ooc.cn/posts/agent-access/ 为准，本仓库为数据集快照与 MCP 服务端
+的开源主页。

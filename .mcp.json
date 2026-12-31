@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai-free-tier-dataset": {
+      "command": "uvx",
+      "args": ["ai-free-tier-dataset-mcp"]
+    }
+  }
+}
