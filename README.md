@@ -1,5 +1,7 @@
 # AI Free-Tier Dataset & MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-j8c2026-ai-free-tier-dataset-mcp-72ebdacd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-j8c2026-ai-free-tier-dataset-mcp-72ebdacd)
+
 <!-- mcp-name: io.github.j8c2026/ai-free-tier-dataset-mcp -->
 
 A CC BY 4.0 dataset of **123 verified free quotas, limited-time offers, daily
