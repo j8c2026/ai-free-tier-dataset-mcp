@@ -30,7 +30,7 @@ LOCAL_CANDIDATES = [
     str(Path(__file__).resolve().parent / "pricing.json"),
 ]
 SECTIONS = ["free_quotas", "limited_offers", "expiring_notices",
-            "daily_checkin", "daily_reset"]
+            "daily_checkin", "daily_reset", "verified_claims"]
 _cache = {"at": 0, "data": None, "src": ""}
 
 
