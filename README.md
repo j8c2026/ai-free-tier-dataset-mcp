@@ -2,6 +2,18 @@
 
 <!-- mcp-name: io.github.j8c2026/ai-free-tier-dataset-mcp -->
 
+[![Blog: AI薅羊毛实测](https://img.shields.io/badge/blog-blog.8ooc.cn-orange)](https://blog.8ooc.cn/)
+[![Dataset: CC BY 4.0](https://img.shields.io/badge/dataset-CC%20BY%204.0-blue)](https://creativecommons.org/licenses/by/4.0/)
+[![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.j8c2026%2Fai--free--tier--dataset--mcp-purple)](https://registry.modelcontextprotocol.io/v0/servers?search=ai-free-tier-dataset-mcp)
+[![GitHub stars](https://img.shields.io/github/stars/j8c2026/ai-free-tier-dataset-mcp?style=social)](https://github.com/j8c2026/ai-free-tier-dataset-mcp/stargazers)
+[![Glama MCP score](https://glama.ai/mcp/servers/j8c2026/ai-free-tier-dataset-mcp/badges/score.svg)](https://glama.ai/mcp/servers/j8c2026/ai-free-tier-dataset-mcp)
+
+> 📝 Daily write-ups, verification notes and expiry alerts: **[blog.8ooc.cn](https://blog.8ooc.cn/)**
+> (中文实测站「AI薅羊毛实测」) · [Free-quota table](https://blog.8ooc.cn/posts/cheap-api-price-summary/)
+> · [Current limited offers](https://blog.8ooc.cn/posts/free-offers-current/)
+> · [Changes log](https://blog.8ooc.cn/posts/changes/)
+> · [About / contact](https://blog.8ooc.cn/about/)
+
 A CC BY 4.0 dataset of **136 verified free quotas, limited-time offers, daily
 check-in and daily-reset credits** for AI APIs and tools — every row carries
 its official source URL and verification date — plus a zero-dependency MCP
@@ -16,12 +28,12 @@ dataset snapshot (`pricing.json`) and the MCP server (`dataset_mcp.py`).
 
 ## What's in the dataset
 
-Snapshot of 2026-12-29 (`pricing.json`, `meta.counts`):
+Snapshot of 2026-12-31 (`pricing.json`, `meta.counts`):
 
 | Section | Entries | What it covers |
 |---|---:|---|
-| `free_quotas` | 44 | Long-term free tiers of AI APIs/tools |
-| `limited_offers` | 56 | Limited-time offers and trials |
+| `free_quotas` | 49 | Long-term free tiers of AI APIs/tools |
+| `limited_offers` | 64 | Limited-time offers and trials |
 | `expiring_notices` | 1 | Offers about to expire |
 | `daily_checkin` | 15 | Daily check-in credits (manual claim) |
 | `daily_reset` | 7 | Daily-reset credits (automatic) |
@@ -106,6 +118,30 @@ trials, expired offers) are logged on the
 tiers and official activities are listed — no paywall bypass, reverse-proxy
 or bulk-registration schemes. Details:
 https://blog.8ooc.cn/posts/methodology/
+
+## Changelog
+
+Dataset snapshots and MCP server changes are tracked in
+[CHANGELOG.md](CHANGELOG.md) and GitHub Releases; quota changes
+(cuts, ended trials, expiries) are logged daily on the blog
+[changes page](https://blog.8ooc.cn/posts/changes/). The canonical
+dataset at blog.8ooc.cn is updated daily — this repo syncs snapshots
+from it, so star/watch this repo for release notifications.
+
+## Keywords / 关键词
+
+**EN:** free AI API, free LLM API, free API credits, no credit card free tier,
+permanent free tier, daily reset credits, daily check-in credits, limited-time
+AI offers, AI API pricing, LLM pricing dataset, open dataset, MCP server,
+Model Context Protocol, AI agents, Claude Code, Codex, Cursor, Gemini API,
+DeepSeek, Groq, OpenRouter free models, SiliconFlow, GLM free API, student
+discounts, cloud credits, startup credits, free tokens, API quota tracker.
+
+**中文：** 免费 AI API、免费大模型 API、免费额度、免绑卡免费、永久免费档、
+每日重置积分、每日签到积分、限时优惠、AI API 价格、LLM 定价数据集、开放数据集、
+MCP 服务端、AI Agent 工具、Claude Code 替代、Gemini 免费额度、DeepSeek 价格、
+Groq 免费、OpenRouter 免费模型、硅基流动免费模型、智谱 GLM 免费 API、百炼免费额度、
+火山引擎免费额度、学生认证优惠、云厂商免费额度、免费 Token、额度到期提醒。
 
 ## License
 
