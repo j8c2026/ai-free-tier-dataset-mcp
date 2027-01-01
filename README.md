@@ -16,11 +16,11 @@
 > · [Changes log](https://blog.8ooc.cn/posts/changes/)
 > · [About / contact](https://blog.8ooc.cn/about/)
 
-A CC BY 4.0 dataset of **192 rows** for AI APIs and tools: a 156-row main
-table (49 long-term free quotas, 84 limited-time offers, 1 expiring notice,
-15 daily check-in and 7 daily-reset credits; as of 2027-01-01, 105 rows are
-available, 25 are pending recheck and 26 have expired) plus a separate
-36-row `verified_claims` section (34 available, 2 expired) — the 192 total
+A CC BY 4.0 dataset of **193 rows** for AI APIs and tools: a 157-row main
+table (49 long-term free quotas, 85 limited-time offers, 1 expiring notice,
+15 daily check-in and 7 daily-reset credits; as of 2027-01-01, 109 rows are
+available, 25 are pending recheck and 23 have expired) plus a separate
+36-row `verified_claims` section (34 available, 2 expired) — the 193 total
 is **not** claimed as all verified. Every row carries its official source
 URL and verification date — plus a zero-dependency MCP
 server so Claude Code, Codex, Cursor and other MCP clients can query it
@@ -39,12 +39,12 @@ Snapshot of 2027-01-01 (`pricing.json`, `meta.counts`):
 | Section | Entries | What it covers |
 |---|---:|---|
 | `free_quotas` | 49 | Long-term free tiers of AI APIs/tools |
-| `limited_offers` | 84 | Limited-time offers and trials |
+| `limited_offers` | 85 | Limited-time offers and trials |
 | `expiring_notices` | 1 | Offers about to expire |
 | `daily_checkin` | 15 | Daily check-in credits (manual claim) |
 | `daily_reset` | 7 | Daily-reset credits (automatic) |
 | `verified_claims` | 36 | Separately listed verified claims (not part of the free-tier table) |
-| **Total** | **192** | Main table 156 (105 available / 25 pending recheck / 26 expired) + verified claims 36 (34 available / 2 expired), as of 2027-01-01 |
+| **Total** | **193** | Main table 157 (109 available / 25 pending recheck / 23 expired) + verified claims 36 (34 available / 2 expired), as of 2027-01-01 |
 
 Each row includes: name, category, quota (plain text with amount/count/token
 terms), conditions, deadline, official source URL, verification date
@@ -154,10 +154,10 @@ Groq 免费、OpenRouter 免费模型、硅基流动免费模型、智谱 GLM �
 
 ## 中文说明
 
-AI薅羊毛实测（blog.8ooc.cn）维护一份 AI 免费额度数据集：共 192 行——主表 156 条
-（长期免费 49、限时优惠 84、即将失效 1、每日签到 15、每日重置 7；截至 2027-01-01
-可用 105、待复核 25、已失效 26），另有已核实声明 verified_claims 36 条单列
-（可用 34、已失效 2），不把 192 整体称已核实。逐行标注官方来源链接与核对日期，官方未公布
+AI薅羊毛实测（blog.8ooc.cn）维护一份 AI 免费额度数据集：共 193 行——主表 157 条
+（长期免费 49、限时优惠 85、即将失效 1、每日签到 15、每日重置 7；截至 2027-01-01
+可用 109、待复核 25、已失效 23），另有已核实声明 verified_claims 36 条单列
+（可用 34、已失效 2），不把 193 整体称已核实。逐行标注官方来源链接与核对日期，官方未公布
 的数字明确标注、不编造。数据集以 pricing.json 形式按 CC BY 4.0 开放（署名即可
 商用），并提供零依赖 MCP 服务端，Agent 可直接查询额度与即将到期的活动；另有
 RSS 全文与 llms.txt 供订阅和机器读取。无需注册、无需 API Key。最新版以

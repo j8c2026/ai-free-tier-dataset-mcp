@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """blog.8ooc.cn 免费额度数据集 MCP 服务端（stdio，零依赖，单文件）。
 
-把 pricing.json（192 行：主表 156 条免费额度/限时优惠/签到/重置，截至 2027-01-01 可用 105/待复核 25/已失效 26，另 verified_claims 已核实声明 36 条单列，不整体称已核实；CC BY 4.0，逐行官方来源
+把 pricing.json（193 行：主表 157 条免费额度/限时优惠/签到/重置，截至 2027-01-01 可用 109/待复核 25/已失效 23，另 verified_claims 已核实声明 36 条单列，不整体称已核实；CC BY 4.0，逐行官方来源
 +核对日期）暴露成 MCP 工具，任何支持 MCP 的 Agent（Claude Code/Codex/Cursor/
 本地 agent）挂上就能查「哪家有免费额度、截止哪天」，不用自己解析 JSON。
 数据同源：优先读本地仓库 data/pricing.json（站内表格同一数据源），
