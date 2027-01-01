@@ -7,7 +7,7 @@ build-backend = "hatchling.build"
 [project]
 name = "ai-free-tier-dataset-mcp"
 version = "1.0.0"
-description = "MCP server for a CC BY 4.0 dataset of free quotas and limited offers for AI APIs and tools (192 rows: 156-row main table plus 36 separately listed verified claims)"
+description = "MCP server for a CC BY 4.0 dataset of free quotas and limited offers for AI APIs and tools (190+ tracked entries and growing, including separately listed verified claims)"
 readme = "README.md"
 license = "MIT"
 requires-python = ">=3.10"
