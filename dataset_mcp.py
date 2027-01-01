@@ -132,6 +132,7 @@ TOOLS = [
     {"name": "dataset_meta",
      "description": "blog.8ooc.cn 免费额度数据集元信息：版本、各类条数、授权（CC BY 4.0）、字段释义。查额度前先看数据新鲜度。",
      "inputSchema": {"type": "object", "properties": {}},
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
      "fn": tool_dataset_meta},
     {"name": "search_free_quotas",
      "description": "搜 AI 免费额度/限时优惠/签到/每日重置条目（逐行官方来源+核对日期）。query 匹配名称/额度/条件；可按 section/category/cycle/status 过滤。",
@@ -142,16 +143,19 @@ TOOLS = [
          "cycle": {"type": "string", "description": "如 每天/每月/一次性/长期免费"},
          "status": {"type": "string", "description": "如 有效/限时有效/即将失效"},
          "limit": {"type": "integer", "default": 20, "maximum": 50}}},
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
      "fn": tool_search},
     {"name": "get_entry",
      "description": "按平台/活动名称取完整记录（含领取条件、官方链接、人民币折算、核对日期）。",
      "inputSchema": {"type": "object", "properties": {
          "name": {"type": "string"}}, "required": ["name"]},
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
      "fn": tool_get_entry},
     {"name": "list_expiring",
      "description": "列 N 天内到期的限时免费/优惠条目，按剩余天数排序，适合到期提醒。",
      "inputSchema": {"type": "object", "properties": {
          "days": {"type": "integer", "default": 7, "maximum": 365}}},
+     "annotations": {"readOnlyHint": True, "destructiveHint": False, "idempotentHint": True, "openWorldHint": False},
      "fn": tool_list_expiring},
 ]
 
@@ -167,7 +171,7 @@ def handle(req):
         return {"jsonrpc": "2.0", "id": rid, "result": {}}
     if method == "tools/list":
         return {"jsonrpc": "2.0", "id": rid, "result": {
-            "tools": [{k: t[k] for k in ("name", "description", "inputSchema")}
+            "tools": [{k: t[k] for k in ("name", "description", "inputSchema", "annotations") if k in t}
                       for t in TOOLS]}}
     if method == "tools/call":
         p = req.get("params", {})
